@@ -315,6 +315,7 @@ const config = {
 			ytd-video-renderer:has(.badge-style-type-members-only),
 			ytd-video-renderer:has(.yt-badge-shape--membership),
 			ytd-compact-video-renderer:has(.badge-style-type-members-only),
+			ytd-rich-item-renderer:has(.ytContentMetadataViewModelBadge .ytBadgeShapePromoted),
 			#related yt-lockup-view-model:has(.yt-badge-shape--commerce > .yt-badge-shape__icon),
 			#related yt-lockup-view-model:has(.yt-badge-shape--membership) {
 				display: none !important;
