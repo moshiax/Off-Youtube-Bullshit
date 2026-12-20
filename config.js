@@ -797,6 +797,23 @@ const config = {
 				opacity: 0 !important;
 				visibility: hidden !important;
 			}
+			/* Remove bullshit new player seeking */
+			.ytp-unified-seek-wrapper {
+				opacity: 0 !important;
+				pointer-events: none !important;
+			}
+
+			/* Keep bottom controls visible AND clickable during unified seek */
+			.ytp-unified-seek-hide-controls .ytp-chrome-bottom,
+			.ytp-unified-seek-hide-controls .ytp-chrome-controls,
+			.ytp-unified-seek-hide-controls .ytp-chrome-controls *,
+			.ytp-unified-seek-active .ytp-chrome-bottom,
+			.ytp-unified-seek-active .ytp-chrome-controls,
+			.ytp-unified-seek-active .ytp-chrome-controls * {
+				opacity: 1 !important;
+				visibility: visible !important;
+				pointer-events: auto !important;
+			}
 			/* Disable player shadows */
 			.ytp-gradient-top,
 			.ytp-gradient-bottom {
