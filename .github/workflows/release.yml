@@ -27,7 +27,7 @@ jobs:
           node-version: '16'
 
       - name: Install crx packager
-        run: npm install -g crx
+        run: npm install -g "crx@^5"
 
       - name: Get release metadata
         run: |
